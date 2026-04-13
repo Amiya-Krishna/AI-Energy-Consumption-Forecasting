@@ -161,7 +161,7 @@ Real-world AI simulation
 Amiya Krishna Chaurasiya
 
 GitHub: https://github.com/Amiya-Krishna
-LinkedIn: https://www.linkedin.com/in/amiya-krishna-c-7047b4328
+LinkedIn: https://www.linkedin.com/in/amiya-krishna
 
 ## ⭐ Support
 If you like this project:
